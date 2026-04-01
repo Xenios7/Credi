@@ -1,53 +1,66 @@
-# Welcome to your Lovable project
+# 💳 Credi
 
-## Project info
+An AI-powered personal finance coach that tracks spending, classifies transactions using machine learning, and provides actionable insights to improve your credit score.
 
-## How can I edit this code?
+> Built during a Hackathon.
+## Features
 
-There are several ways of editing your application.
+- **Credit Score Dashboard** — Overall (0-1000) and monthly (0-100) scores with trend tracking
+- **AI Coach** — Personalized suggestions and challenges to boost your score
+- **Spending Insights** — Compare this month vs last month across multiple bank accounts (BoC, Revolut)
+- **Category Breakdown** — Spending categorized automatically (groceries, entertainment, gambling flags, etc.)
+- **Goals & Challenges** — Activate AI-suggested goals and track progress with streaks
+- **Warning System** — Severity-based alerts for risky spending behavior
+- **ML Transaction Classifier** — scikit-learn model that classifies transactions by category
 
-**Use your preferred IDE**
+## 🛠️ Tech Stack
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+| Layer | Technology |
+|-------|-----------|
+| Frontend | React, TypeScript, Vite |
+| Styling | Tailwind CSS |
+| Backend | FastAPI (Python) |
+| ML Model | scikit-learn (TF-IDF + classifier) |
+| Database | SQLite |
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+## Running the Project
 
-Follow these steps:
+### Backend
+```bash
+cd backend
+python -m venv venv
+source venv/bin/activate
+pip install -r requirements.txt
+uvicorn app:app --reload --port 8000
+```
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
+### Frontend
+```bash
+npm install
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+Open `http://localhost:5173` in your browser.
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+## Project Structure
+```
+credi/
+├── backend/
+│   ├── app.py                 # FastAPI endpoints
+│   ├── credi_tx_classifier.py # ML transaction classifier
+│   ├── database.py            # SQLite models
+│   └── requirements.txt
+├── src/
+│   ├── pages/
+│   │   ├── Home.tsx           # Score dashboard & warnings
+│   │   ├── Coach.tsx          # AI suggestions & challenges
+│   │   ├── Spending.tsx       # Spending charts & categories
+│   │   └── Goals.tsx          # Goals & challenge tracking
+│   ├── components/            # UI components
+│   ├── store/crediStore.ts    # Zustand global state
+│   └── types/credi.ts         # TypeScript interfaces
+```
 
-**Use GitHub Codespaces**
+## Notes
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+Hackathon project exploring AI-assisted personal finance. The ML model classifies transaction descriptions into spending categories using TF-IDF vectorization.
