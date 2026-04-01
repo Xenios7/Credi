@@ -1,0 +1,6 @@
+fastapi>=0.110
+uvicorn[standard]>=0.24
+sqlalchemy>=2.0
+scikit-learn>=1.3
+numpy>=1.24
+joblib>=1.3
