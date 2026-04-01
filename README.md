@@ -1,4 +1,4 @@
-# 💳 Credi
+  # 💳 Credi
 
 An AI-powered personal finance coach that tracks spending, classifies transactions using machine learning, and provides actionable insights to improve your credit score.
 
@@ -12,6 +12,28 @@ An AI-powered personal finance coach that tracks spending, classifies transactio
 - **Goals & Challenges** — Activate AI-suggested goals and track progress with streaks
 - **Warning System** — Severity-based alerts for risky spending behavior
 - **ML Transaction Classifier** — scikit-learn model that classifies transactions by category
+
+## 📸 Screenshots
+
+### Home — Credit Score Dashboard
+<a href="https://github.com/user-attachments/assets/270c3888-1834-40e8-808f-70d21141b073">
+  <img src="https://github.com/user-attachments/assets/270c3888-1834-40e8-808f-70d21141b073" height="500" />
+</a>
+
+### Spending Insights
+<a href="https://github.com/user-attachments/assets/81ffa937-de55-423d-9c1b-7271bc33a8d6">
+  <img src="https://github.com/user-attachments/assets/81ffa937-de55-423d-9c1b-7271bc33a8d6" height="500" />
+</a>
+
+### Spending Categories
+<a href="https://github.com/user-attachments/assets/76224235-17d2-40b9-8c85-a7e94a27166f">
+  <img src="https://github.com/user-attachments/assets/76224235-17d2-40b9-8c85-a7e94a27166f" height="500" />
+</a>
+
+### AI Coach
+<a href="https://github.com/user-attachments/assets/92ae5fa3-f76f-4d7c-9dfa-2a368e608ada">
+  <img src="https://github.com/user-attachments/assets/92ae5fa3-f76f-4d7c-9dfa-2a368e608ada" height="500" />
+</a>
 
 ## 🛠️ Tech Stack
 
